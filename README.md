@@ -1,3 +1,5 @@
+项目结构：
+
 trader/
 │
 ├─ backend/                        # Python 后端服务
